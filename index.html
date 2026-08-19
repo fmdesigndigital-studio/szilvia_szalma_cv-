@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Szilvia Szalma | Lebenslauf</title>
+  <meta name="description" content="Lebenslauf von Szilvia Szalma - erfahrene Mitarbeiterin in Produktion, Verpackung und Qualitätskontrolle medizinischer Produkte.">
+  <meta name="theme-color" content="#236f69">
+  <meta property="og:title" content="Szilvia Szalma | Lebenslauf">
+  <meta property="og:description" content="Erfahrung in Produktion, medizinischer Verpackung und Qualitätskontrolle.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./og.png">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <style>
+    @font-face {
+      font-family: "CV Sans";
+      src: url("./DejaVuSans.ttf") format("truetype");
+      font-style: normal;
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "CV Sans";
+      src: url("./DejaVuSans-Bold.ttf") format("truetype");
+      font-style: normal;
+      font-weight: 700 900;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "CV Sans";
+      src: url("./DejaVuSans-Oblique.ttf") format("truetype");
+      font-style: italic;
+      font-weight: 400;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "CV Sans";
+      src: url("./DejaVuSans-BoldOblique.ttf") format("truetype");
+      font-style: italic;
+      font-weight: 700 900;
+      font-display: swap;
+    }
+
+    :root {
+      --ink: #283b40;
+      --muted: #5f6f73;
+      --teal: #236f69;
+      --teal-dark: #175853;
+      --blue: #72aee0;
+      --mist: #eef5f5;
+      --paper: #fbfcfa;
+      --line: #d9e5e4;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "CV Sans", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    main { overflow: hidden; }
+    h1, h2, h3, p { margin-top: 0; }
+
+    .site-header {
+      width: min(1180px, calc(100% - 48px));
+      min-height: 88px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 1px solid var(--line);
+    }
+    .wordmark { display: flex; align-items: center; gap: 12px; }
+    .wordmark span {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      background: var(--teal);
+      color: white;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .08em;
+    }
+    .wordmark strong { font-size: 15px; letter-spacing: .02em; }
+    nav { display: flex; align-items: center; gap: 30px; font-size: 14px; font-weight: 600; }
+    nav a { transition: color .2s ease; }
+    nav a:hover, nav a:focus-visible { color: var(--teal); }
+    .nav-contact { padding: 10px 18px; border: 1px solid var(--teal); border-radius: 999px; color: var(--teal); }
+
+    .hero {
+      width: min(1180px, calc(100% - 48px));
+      margin: 0 auto;
+      min-height: 700px;
+      padding: 84px 0 78px;
+      display: grid;
+      grid-template-columns: 1.06fr .94fr;
+      gap: clamp(44px, 7vw, 100px);
+      align-items: center;
+    }
+    .eyebrow, .section-kicker {
+      margin: 0 0 16px;
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .hero-name {
+      margin: 0 0 18px;
+      color: var(--teal);
+      font-size: clamp(34px, 4vw, 52px);
+      line-height: 1;
+      letter-spacing: -.04em;
+      font-weight: 800;
+    }
+    .hero-title {
+      max-width: 720px;
+      margin-bottom: 28px;
+      font-size: clamp(46px, 5.5vw, 72px);
+      line-height: .98;
+      letter-spacing: -.055em;
+      font-weight: 780;
+    }
+    .hero-title em, .goal-section h2 em { color: var(--teal); font-style: normal; }
+    .hero-intro { max-width: 650px; margin-bottom: 34px; color: var(--muted); font-size: 19px; line-height: 1.7; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 52px; }
+    .button {
+      min-height: 50px;
+      padding: 12px 20px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 26px;
+      font-size: 14px;
+      font-weight: 750;
+      transition: transform .2s ease, background .2s ease;
+    }
+    .button:hover, .button:focus-visible { transform: translateY(-2px); }
+    .button-primary { background: var(--teal); color: white; }
+    .button-primary:hover, .button-primary:focus-visible { background: var(--teal-dark); }
+    .button-secondary { border: 1px solid var(--line); background: white; }
+    .hero-facts { margin: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .hero-facts div { padding-top: 16px; border-top: 1px solid var(--line); }
+    .hero-facts dt { color: var(--teal); font-size: 20px; font-weight: 780; letter-spacing: -.03em; }
+    .hero-facts dd { margin: 2px 0 0; color: var(--muted); font-size: 12px; }
+
+    .portrait-wrap { position: relative; max-width: 470px; justify-self: end; }
+    .portrait-accent {
+      position: absolute;
+      z-index: -1;
+      inset: -24px 38px 35px -34px;
+      border-radius: 48% 48% 12px 12px;
+      background: var(--mist);
+    }
+    .portrait {
+      display: block;
+      width: 100%;
+      aspect-ratio: .79;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 48% 48% 12px 12px;
+      filter: saturate(.92);
+      box-shadow: 0 24px 70px rgba(36, 71, 75, .14);
+    }
+    .availability {
+      position: absolute;
+      left: -35px;
+      bottom: 24px;
+      width: min(290px, 80%);
+      padding: 15px 18px;
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      border: 1px solid rgba(35, 111, 105, .12);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, .94);
+      box-shadow: 0 16px 35px rgba(40, 59, 64, .12);
+      font-size: 13px;
+      font-weight: 650;
+    }
+    .availability span { flex: 0 0 auto; width: 9px; height: 9px; border-radius: 50%; background: #49a56b; box-shadow: 0 0 0 5px #e6f5eb; }
+
+    .section { width: min(1180px, calc(100% - 48px)); margin: 0 auto; padding: 112px 0; }
+    .section h2, .goal-section h2 { margin-bottom: 28px; font-size: clamp(36px, 4.5vw, 58px); line-height: 1.07; letter-spacing: -.045em; }
+    .about { display: grid; grid-template-columns: .75fr 1.25fr .8fr; gap: clamp(36px, 6vw, 84px); border-top: 1px solid var(--line); align-items: start; }
+    .about-copy .lead { color: var(--ink); font-size: 22px; line-height: 1.55; }
+    .about-copy p { color: var(--muted); }
+    .contact-card { padding: 26px; border-radius: 10px; background: var(--ink); color: white; box-shadow: 0 22px 45px rgba(40, 59, 64, .15); }
+    .contact-card > p { margin-bottom: 18px; color: #9fceca; font-weight: 750; }
+    .contact-card a, .contact-card div { display: flex; align-items: flex-start; gap: 11px; margin: 12px 0; color: #eef5f5; font-size: 13px; line-height: 1.45; overflow-wrap: anywhere; }
+    .contact-card span { flex: 0 0 auto; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: rgba(255,255,255,.1); color: #9fceca; font-family: "CV Sans", Arial, sans-serif; font-size: 15px; font-weight: 700; line-height: 1; }
+    .contact-card address { margin: 0; font-style: normal; }
+    .sr-only { position: absolute !important; width: 1px !important; height: 1px !important; padding: 0 !important; margin: -1px !important; overflow: hidden !important; clip: rect(0, 0, 0, 0) !important; white-space: nowrap !important; border: 0 !important; background: transparent !important; }
+
+    .experience-section { background: white; position: relative; }
+    .experience-section::before { content: ""; position: absolute; z-index: -1; inset: 0 50%; width: 100vw; transform: translateX(-50%); background: white; }
+    .section-heading { margin-bottom: 60px; display: flex; justify-content: space-between; gap: 40px; align-items: end; }
+    .section-heading h2 { margin: 0; }
+    .section-heading > p { max-width: 430px; margin: 0; color: var(--muted); }
+    .timeline { border-top: 1px solid var(--line); }
+    .timeline-item { display: grid; grid-template-columns: 200px 1fr; gap: 54px; padding: 31px 0; border-bottom: 1px solid var(--line); }
+    .timeline-item time, .education-item time { color: var(--teal); font-size: 13px; font-weight: 760; letter-spacing: .02em; }
+    .timeline-item h3 { margin-bottom: 2px; font-size: 22px; line-height: 1.25; }
+    .company { margin-bottom: 13px; color: var(--muted); font-style: italic; }
+    .timeline-item ul { margin: 0; padding-left: 19px; color: var(--muted); }
+    .timeline-item li::marker, .skill-card li::marker { color: var(--teal); }
+
+    .skills-section { padding-bottom: 125px; }
+    .skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .skill-card { min-height: 310px; padding: 30px; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 10px; background: white; transition: transform .2s ease, box-shadow .2s ease; }
+    .skill-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(40, 59, 64, .09); }
+    .skill-card > span { color: var(--blue); font-size: 13px; font-weight: 800; }
+    .skill-card h3 { margin: auto 0 14px; font-size: 25px; line-height: 1.15; letter-spacing: -.02em; }
+    .skill-card ul { margin: 0; padding-left: 18px; color: var(--muted); }
+    .skill-card li + li { margin-top: 7px; }
+
+    .details-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(40px, 8vw, 110px); border-top: 1px solid var(--line); }
+    .education-item { padding: 22px 0; border-top: 1px solid var(--line); }
+    .education-item h3 { margin: 5px 0 3px; font-size: 20px; }
+    .education-item p { margin: 0; color: var(--muted); }
+    .qualifications-card { padding: 48px; border-radius: 12px; background: var(--mist); }
+    .language-list { margin: 8px 0 0; }
+    .language-list div { display: flex; justify-content: space-between; gap: 24px; padding: 15px 0; border-bottom: 1px solid rgba(35, 111, 105, .16); }
+    .language-list div:last-child { border-bottom: 0; }
+    .language-list dt { font-weight: 750; }
+    .language-list dd { margin: 0; color: var(--muted); text-align: right; }
+
+    .goal-section { padding: 112px max(24px, calc((100vw - 1180px) / 2)); background: var(--ink); color: white; }
+    .goal-section .section-kicker { color: #8ec9c3; }
+    .goal-section h2 { max-width: 980px; margin-bottom: 54px; font-size: clamp(40px, 5vw, 68px); }
+    .goal-section h2 em { color: #8ec9c3; }
+    .goal-meta { display: flex; justify-content: space-between; gap: 24px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,.18); color: #c7d3d4; font-size: 14px; }
+    .goal-meta p { margin: 0; }
+
+    footer { width: min(1180px, calc(100% - 48px)); margin: 0 auto; padding: 48px 0 28px; display: flex; justify-content: space-between; gap: 30px; color: var(--muted); font-size: 13px; }
+    footer p { margin: 0; }
+    .footer-name { color: var(--ink); font-size: 18px; font-weight: 800; }
+    .footer-links { display: flex; gap: 24px; align-items: center; }
+    .footer-links a:hover, .footer-links a:focus-visible { color: var(--teal); }
+    .copyright { width: min(1180px, calc(100% - 48px)); margin: 0 auto; padding: 22px 0 34px; border-top: 1px solid var(--line); text-align: center; color: var(--muted); font-size: 12px; }
+    .copyright em { display: block; margin-top: 4px; color: var(--teal); }
+
+    :focus-visible { outline: 3px solid rgba(114,174,224,.65); outline-offset: 4px; }
+
+    @media (max-width: 900px) {
+      nav a:not(.nav-contact) { display: none; }
+      .hero { min-height: auto; grid-template-columns: 1fr; padding-top: 62px; }
+      .portrait-wrap { width: min(78vw, 480px); justify-self: center; margin-top: 30px; }
+      .about { grid-template-columns: 1fr 1fr; }
+      .about > div:first-child { grid-column: 1 / -1; }
+      .skill-grid { grid-template-columns: 1fr; }
+      .skill-card { min-height: 230px; }
+      .details-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 640px) {
+      .site-header, .hero, .section, footer, .copyright { width: min(100% - 32px, 1180px); }
+      .site-header { min-height: 74px; }
+      .wordmark strong { display: none; }
+      .nav-contact { padding: 8px 15px; }
+      .hero { padding: 50px 0 72px; gap: 46px; }
+      .hero-title { font-size: clamp(43px, 13vw, 60px); }
+      .hero-intro { font-size: 17px; }
+      .hero-actions { flex-direction: column; }
+      .button { width: 100%; }
+      .hero-facts { grid-template-columns: 1fr; gap: 12px; }
+      .hero-facts div { display: flex; align-items: baseline; gap: 12px; }
+      .portrait-wrap { width: 86vw; }
+      .availability { left: -10px; bottom: 18px; }
+      .section { padding: 80px 0; }
+      .about { grid-template-columns: 1fr; gap: 22px; }
+      .about > div:first-child { grid-column: auto; }
+      .contact-card { margin-top: 12px; }
+      .section-heading { display: block; margin-bottom: 40px; }
+      .section-heading > p { margin-top: 20px; }
+      .timeline-item { grid-template-columns: 1fr; gap: 8px; padding: 28px 0; }
+      .qualifications-card { padding: 30px 24px; }
+      .goal-section { padding-top: 82px; padding-bottom: 82px; }
+      .goal-meta, footer { flex-direction: column; }
+      .footer-links { flex-wrap: wrap; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="site-header">
+      <a class="wordmark" href="#start" aria-label="Szilvia Szalma - zum Seitenanfang">
+        <span>SS</span><strong>Szilvia Szalma</strong>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#profil">Profil</a>
+        <a href="#erfahrung">Berufserfahrung</a>
+        <a href="#faehigkeiten">Fähigkeiten</a>
+        <a class="nav-contact" href="mailto:silvijasalma@gmail.com">Kontakt</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="start">
+      <div class="hero-copy">
+        <p class="eyebrow">Produktion · Verpackung · Qualitätskontrolle</p>
+        <h1 class="hero-name">Szilvia Szalma</h1>
+        <h2 class="hero-title">Zuverlässig in der Produktion.<br><em>Präzise in jedem Arbeitsschritt.</em></h2>
+        <p class="hero-intro">Gewissenhafte Mitarbeiterin mit langjähriger Erfahrung in der Produktion, Qualitätskontrolle und Verpackung medizinischer Produkte.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="./Szilvia_Szalma_CV_FINAL_DE.pdf" download>Lebenslauf herunterladen <span aria-hidden="true">↓</span></a>
+          <a class="button button-secondary" href="mailto:silvijasalma@gmail.com">E-Mail schreiben <span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="hero-facts">
+          <div><dt>seit 1990</dt><dd>vielseitige Berufserfahrung</dd></div>
+          <div><dt>GMP</dt><dd>Hygiene und Qualität</dd></div>
+          <div><dt>Klasse B</dt><dd>Führerschein</dd></div>
+        </dl>
+      </div>
+      <div class="portrait-wrap">
+        <div class="portrait-accent" aria-hidden="true"></div>
+        <img class="portrait" src="./silvija-salma-portret.png" alt="Professionelles Porträt von Szilvia Szalma">
+        <div class="availability"><span aria-hidden="true"></span>Bereit für Früh- und Spätschichten</div>
+      </div>
+    </section>
+
+    <section class="section about" id="profil">
+      <div><p class="section-kicker">Über mich</p><h2>Berufliches Profil</h2></div>
+      <div class="about-copy">
+        <p class="lead">Zuverlässige, gewissenhafte und präzise Mitarbeiterin mit Erfahrung in der Produktion, Qualitätskontrolle und Verpackung medizinischer Produkte.</p>
+        <p>Ich arbeite mit Robotern, Produktionsmaschinen sowie halbautomatischen und vollautomatischen Verpackungsmaschinen. In neue selbstständige Tätigkeiten arbeite ich mich schnell ein, halte Arbeitsverfahren und Qualitätsstandards verantwortungsbewusst ein und arbeite konstruktiv im Team.</p>
+      </div>
+      <aside class="contact-card" aria-label="Kontaktdaten">
+        <p>Kontakt</p>
+        <a href="tel:+491785474760"><span aria-hidden="true">☎</span><span class="sr-only">Telefon:</span>0178 5474760</a>
+        <a href="mailto:silvijasalma@gmail.com"><span aria-hidden="true">✉</span><span class="sr-only">E-Mail:</span>silvijasalma@gmail.com</a>
+        <div><span aria-hidden="true">⌖</span><span class="sr-only">Adresse:</span><address>Ginsterweg 16<br>75378 Bad Liebenzell</address></div>
+      </aside>
+    </section>
+
+    <section class="section experience-section" id="erfahrung">
+      <div class="section-heading">
+        <div><p class="section-kicker">Werdegang</p><h2>Berufserfahrung</h2></div>
+        <p>Praxis in Produktion, medizinischer Verpackung, Qualitätskontrolle, Verkauf und Textilverarbeitung.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item"><time>seit 17.01.2022</time><div><h3>Mitarbeiterin - Produktion / Verpackung</h3><p class="company">Gindele GmbH, Neuhausen</p><ul><li>Arbeit an einem Roboter, der einen medizinischen Absaugbeutel herstellt</li><li>Bedienung von Robotern und Produktionsmaschinen</li><li>Verpackung und visuelle Endkontrolle der Produkte</li><li>Präzise Arbeit unter Einhaltung der Produktionsverfahren</li></ul></div></article>
+        <article class="timeline-item"><time>09/2018 - 12/2020</time><div><h3>Produktion und Qualitätskontrolle</h3><p class="company">Medical-Service GmbH / Teleflex, Bad Liebenzell</p><ul><li>Produktion und Qualitätskontrolle medizinischer Katheter</li><li>Beschichten und Verpacken von Kathetern an verschiedenen Maschinen</li><li>Befüllen von Halbfertigprodukten und Durchführung von Kontrolltätigkeiten</li><li>Arbeit an halbautomatischen und vollautomatischen Verpackungsmaschinen</li><li>Konsequente Einhaltung der Hygiene- und GMP-Standards</li></ul></div></article>
+        <article class="timeline-item"><time>06/2018 - 08/2018</time><div><h3>Mitarbeiterin in der Produktion</h3><p class="company">Klett Schokoladen GmbH, Nehren</p><ul><li>Arbeit in der Produktion gemäß den Arbeitsverfahren</li></ul></div></article>
+        <article class="timeline-item"><time>04/2018 - 06/2018</time><div><h3>Küchenhilfskraft</h3><p class="company">Metzgerei Blum GmbH, Althengstett</p></div></article>
+        <article class="timeline-item"><time>2002 - 2018</time><div><h3>Verkäuferin</h3><p class="company">STR Stil, Zrenjanin, Serbien</p><ul><li>Verkauf von Kinderbekleidung</li><li>Kundenbetreuung und tägliche Organisation der Verkaufsaufgaben</li></ul></div></article>
+        <article class="timeline-item"><time>1998 - 2002</time><div><h3>Mitarbeiterin in der Produktion</h3><p class="company">Begej DD, Zrenjanin, Serbien</p><ul><li>Herstellung von Hüten und Baretten</li></ul></div></article>
+        <article class="timeline-item"><time>1994 - 1995</time><div><h3>Verkäuferin</h3><p class="company">P. P. Lisca, Zrenjanin, Serbien</p><ul><li>Verkauf von Unterwäsche</li></ul></div></article>
+        <article class="timeline-item"><time>1990</time><div><h3>Näherin</h3><p class="company">Sloga, Zrenjanin, Serbien</p><ul><li>Konfektionsproduktion und Herstellung von gesteppten Decken</li></ul></div></article>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="faehigkeiten">
+      <div class="section-heading"><div><p class="section-kicker">Kompetenzen</p><h2>Berufliche Fähigkeiten</h2></div></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span>01</span><h3>Maschinen &amp; Robotik</h3><ul><li>Arbeit mit Robotern und Produktionsmaschinen</li><li>Halbautomatische und vollautomatische Verpackungsmaschinen</li><li>Schnelle Einarbeitung in selbstständige Tätigkeiten</li></ul></article>
+        <article class="skill-card"><span>02</span><h3>Qualität &amp; Verpackung</h3><ul><li>Beschichten und Verpacken medizinischer Katheter</li><li>Produktion, Qualitätskontrolle und visuelle Endkontrolle</li><li>Hygiene- und GMP-Standards</li></ul></article>
+        <article class="skill-card"><span>03</span><h3>Arbeitsweise</h3><ul><li>Präzise, verantwortungsvolle und organisierte Arbeitsweise</li><li>Effiziente und konstruktive Zusammenarbeit im Team</li><li>Bereitschaft zur Arbeit in Früh- und Spätschichten</li></ul></article>
+      </div>
+    </section>
+
+    <section class="section details-grid">
+      <article>
+        <p class="section-kicker">Ausbildung</p><h2>Fachliche Grundlage</h2>
+        <div class="education-item"><time>1983 - 1986</time><h3>Textiltechnikerin</h3><p>Tekstilna škola „25. maj“, Zrenjanin</p></div>
+        <div class="education-item"><time>1978 - 1986</time><h3>Grundschulbildung</h3><p>OŠ „Petar Petrović Njegoš“, Zrenjanin</p></div>
+      </article>
+      <article class="qualifications-card">
+        <p class="section-kicker">Weitere Angaben</p><h2>Sprachen &amp; Mobilität</h2>
+        <dl class="language-list"><div><dt>Ungarisch</dt><dd>Muttersprache</dd></div><div><dt>Serbisch</dt><dd>Muttersprache</dd></div><div><dt>Deutsch</dt><dd>gute Kenntnisse</dd></div><div><dt>Führerschein</dt><dd>Klasse B</dd></div></dl>
+      </article>
+    </section>
+
+    <section class="goal-section">
+      <p class="section-kicker">Berufliches Ziel</p>
+      <h2>Meine Erfahrung mit Maschinen und Robotern möchte ich in der Sekundärverpackung einsetzen - <em>präzise, verantwortungsvoll und im Team.</em></h2>
+      <div class="goal-meta"><p>Stabiles Arbeitsumfeld · Fachliche Weiterentwicklung</p><p>Bad Liebenzell</p></div>
+    </section>
+
+    <footer>
+      <div><p class="footer-name">Szilvia Szalma</p><p>Mitarbeiterin in der Produktion und Verpackung medizinischer Produkte</p></div>
+      <div class="footer-links"><a href="tel:+491785474760">Telefon</a><a href="mailto:silvijasalma@gmail.com">E-Mail</a><a href="./Szilvia_Szalma_CV_FINAL_DE.pdf" download>Lebenslauf als PDF</a></div>
+    </footer>
+    <div class="copyright">© 2026 Szilvia Szalma &amp; FM DESING DIGITAL STUDIO<em>Mit digitalen Ausgaben schützen wir die Natur!</em></div>
+  </main>
+</body>
+</html>
